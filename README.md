@@ -2,11 +2,14 @@
 
 # Brisa Teclado
 
+<p align="center"><img src="docs/tela.png" width="80%" alt="Captura de tela no tablet"></p>
+
 Patches do teclado virtual svkbd para toque (Shift visível, ?123, dock, tecla presa).
 
 Faz parte do **[Brisa OS](https://github.com/Brisa-OS/brisa-os)**, sistema Linux leve e feito para toque para o
 tablet Ainol Novo 7 (Allwinner A13). O desenvolvimento acontece no `brisa-os`; este repositório é uma cópia
 sincronizada a cada publicação, para quem quer estudar ou reaproveitar só este programa.
+
 
 ## Hardware
 
